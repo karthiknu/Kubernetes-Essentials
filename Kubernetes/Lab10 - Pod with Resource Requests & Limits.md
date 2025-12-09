@@ -15,10 +15,10 @@ If the Pod tries to use more:
 
 **Reason to set resources:**
 
-✔ Prevent one Pod from consuming too many resources
-✔ Ensure fair usage
-✔ Improve performance and stability
-✔ Help scheduler place Pods correctly
+- Prevent one Pod from consuming too many resources
+- Ensure fair usage
+- Improve performance and stability
+- Help scheduler place Pods correctly
 
 ---
 
