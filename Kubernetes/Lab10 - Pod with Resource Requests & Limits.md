@@ -14,6 +14,7 @@ If the Pod tries to use more:
 * Memory → Pod may get OOMKilled
 
 **Reason to set resources:**
+
 ✔ Prevent one Pod from consuming too many resources
 ✔ Ensure fair usage
 ✔ Improve performance and stability
